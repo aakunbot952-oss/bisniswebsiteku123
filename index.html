@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Pembuatan Website Pro</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255,255,255,0.95);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .contact-btn {
+            background: #25D366;
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+
+        .contact-btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 4rem 2rem;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Services Container */
+        .services-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding-bottom: 4rem;
+        }
+
+        /* Service Card */
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .card-image {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .card-image.business { background: linear-gradient(135deg, #11998e, #38ef7d); }
+        .card-image.bucin { background: linear-gradient(135deg, #ee0979, #ff6a00); }
+        .card-image.math { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h3 {
+            color: #333;
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        .card-content p {
+            color: #666;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .order-btn {
+            display: block;
+            width: 100%;
+            padding: 1rem;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .order-btn:hover {
+            background: #5568d3;
+        }
+
+        /* Features */
+        .features {
+            background: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .features h2 {
+            color: #333;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .feature-item {
+            padding: 1.5rem;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-item h4 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-item p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        footer p {
+            opacity: 0.7;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            text-decoration: none;
+            z-index: 1000;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">🌐 WebPro.ID</div>
+        <a href="https://wa.me/6285750909034" class="contact-btn">📱 Hubungi Kami</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Jasa Pembuatan Website</h1>
+        <p>Mekukan website profesional untuk bisnis, hobi, dan kebutuhan khusus Anda</p>
+    </section>
+
+    <!-- Services -->
+    <section class="services-container">
+        <!-- Website Bisnis -->
+        <div class="service-card">
+            <div class="card-image business">💼</div>
+            <div class="card-content">
+                <h3>Jasa Bikin Website Bisnis</h3>
+                <p>Website profesional untuk perusahaan, Startup, vagy online shop. Dilengkapi desain modern, responsif, dan SEO friendly.</p>
+                <ul>
+                    <li>✓ Desain Eksklusif</li>
+                    <li>✓ Responsive (Mobile Friendly)</li>
+                    <li>✓ Optimasi SEO Dasar</li>
+                    <li>✓ Integrasi WhatsApp</li>
+                </ul>
+                <div class="price">Mulai Rp 30.000</div>
+                <button class="order-btn" onclick="orderViaWhatsapp('Website Bisnis')">Pesan via WhatsApp</button>
+            </div>
+        </div>
+
+        <!-- Website Bucin -->
+        <div class="service-card">
+            <div class="card-image bucin">💕</div>
+            <div class="card-content">
+                <h3>Jasa Bikin Website Bucin</h3>
+                <p>Website special untuk pasangan muda, lamaran, atau anniversary. Romantis dan berkesan!</p>
+                <ul>
+                    <li>✓ Tema Romantis</li>
+                    <li>✓ Gallery Foto Couple</li>
+                    <li>✓ Love Letter Digital</li>
+                    <li>✓ Countdown Jadw</li>
+                </ul>
+                <div class="price">Mulai Rp 20.000</div>
+                <button class="order-btn" onclick="orderViaWhatsapp('Website Bucin')">Pesan via WhatsApp</button>
+            </div>
+        </div>
+
+        <!-- Website Matematika -->
+        <div class="service-card">
+            <div class="card-image math">📐</div>
+            <div class="card-content">
+                <h3>Jasa Bikin Website Matematika</h3>
+                <p>Website untuk guru les, tutor, vagy institusi pendidikan. Dilengkapi kalkulator, rumus, dan Latihan soal interaktif.</p>
+                <ul>
+                    <li>✓ Kalkulator Matematika</li>
+                    <li>✓ Gallery Rumus</li>
+                    <li>✓Latihan Interaktif</li>
+                    <li>✓ Progress Tracking</li>
+                </ul>
+                <div class="price">Mulai Rp 10.000</div>
+                <button class="order-btn" onclick="orderViaWhatsapp('Website Matematika')">Pesan via WhatsApp</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <h2>Mengapa Memilih Kami?</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-icon">🚀</div>
+                <h4>Cepat</h4>
+                <p>Pengerjaan cepat, mulai dari 3 hari kerja</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">💎</div>
+                <h4>Berkualitas</h4>
+                <p> Desain profesional dan modern</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">📱</div>
+                <h4>Responsif</h4>
+                <p>Tampilan sempurna di semua device</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🎯</div>
+                <h4>Terjamin</h4>
+                <p>Revisi gratis sampai puas</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 WebPro.ID - Jasa Pembuatan Website Profesional</p>
+        <p>Hubungi kami: 085750909034</p>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/6285750909034" class="whatsapp-float" target="_blank">💬</a>
+
+    <!-- JavaScript -->
+    <script>
+        function orderViaWhatsapp(service) {
+            const message = `Halo WebPro.ID, saya tertarik pesan ${service}. Bisa minta info lebih lanjut?`;
+            const phone = "6285750909034"; // Ganti dengan nomor WhatsApp Anda
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
